@@ -1,0 +1,14 @@
+name: news_topic_monitoring
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - flask
+  - python-dotenv
+  - pip
+  - pip:
+      - newsapi-python
+  #     - fastapi
